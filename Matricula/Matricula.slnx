@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../CursoDomain/CursoDomain.csproj" />
+  <Project Path="Matricula.csproj" />
+</Solution>
